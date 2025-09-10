@@ -1,0 +1,123 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.layout {
+    border: 2px solid #000;
+    width: 430px;
+    height: 350px;
+    display: grid;
+    gap: 5px;
+    padding: 5px;
+}
+
+.box {
+    border: 1px solid black;
+}
+
+.layout1 {
+    grid-template-rows: 50px 20px 1fr 50px;
+    grid-template-columns: 70px 1fr;
+    grid-template-areas:
+        "nav nav"
+        "sidebar title"
+        "sidebar content"
+        "sidebar footer";
+}
+
+.layout1 .nav {
+    grid-area: nav;
+}
+
+.layout1 .sidebar {
+    grid-area: sidebar;
+}
+
+.layout1 .title {
+    grid-area: title;
+}
+
+.layout1 .content {
+    grid-area: content;
+}
+
+.layout1 .footer {
+    grid-area: footer;
+}
+
+.layout2 {
+    grid-template-rows: 50px 1fr 40px;
+    grid-template-columns: 1fr 1fr 70px;
+    grid-template-areas:
+        "nav nav sidebar"
+        "cont1 cont2 sidebar"
+        "footer footer footer";
+}
+
+.layout2 .nav {
+    grid-area: nav;
+}
+
+.layout2 .sidebar {
+    grid-area: sidebar;
+}
+
+.layout2 .cont1 {
+    grid-area: cont1;
+}
+
+.layout2 .cont2 {
+    grid-area: cont2;
+}
+
+.layout2 .footer {
+    grid-area: footer;
+}
+
+
+.layout3 {
+    grid-template-rows: 50px 30px 1fr 50px;
+    grid-template-columns: 90px 1fr 50px;
+    grid-template-areas:
+        "circle1 nav nav"
+        "bar bar bar"
+        "cont1 cont2 cont2"
+        "footer footer circle2";
+}
+
+.layout3 .circle1 {
+    grid-area: circle1;
+    border-radius: 50%;
+}
+
+.layout3 .circle2 {
+    margin: 3px;
+    grid-area: circle2;
+    border-radius: 50%;
+}
+
+.layout3 .nav {
+    grid-area: nav;
+}
+
+.layout3 .bar {
+    grid-area: bar;
+}
+
+.layout3 .cont1 {
+    grid-area: cont1;
+}
+
+.layout3 .cont2 {
+    grid-area: cont2;
+}
+
+.layout3 .footer {
+    grid-area: footer;
+
+}
